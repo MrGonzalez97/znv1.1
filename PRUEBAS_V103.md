@@ -1,0 +1,1 @@
+Verificación de sintaxis del JavaScript y de integridad del paquete. Prueba interactiva no completada: Chromium rechaza navegación en el entorno (ERR_BLOCKED_BY_ADMINISTRATOR). La sincronización cooperativa requiere pruebas entre host e invitado.
